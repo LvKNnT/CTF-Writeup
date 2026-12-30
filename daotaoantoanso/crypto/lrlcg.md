@@ -364,4 +364,3 @@ HCMUS-CTF{40_y34rs_4nd_add1t1on_LCG_4ttcks_st1ll_w0rks}
 - A purpose-built degree-2 annihilator lattice (with constant-absorbing rows and half-shift centering) is markedly more sample-efficient than reusing order-1 truncated-LCG machinery on a higher-order sequence.
 - When an additive constant is a low-entropy deterministic function of the multiplier (`C = f(A)`), it adds no security - treat it as known once the multiplier is.
 - LLL recovery is probabilistic; when the data offers many independent instances, looping over them is a legitimate, expected part of the solve.
-``` 
